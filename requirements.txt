@@ -1,0 +1,6 @@
+customtkinter
+pywhatkit
+pandas
+openpyxl
+Pillow
+pyautogui
